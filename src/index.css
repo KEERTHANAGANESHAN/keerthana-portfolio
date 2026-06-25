@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-netflixRed: #E50914;
+  --color-netflixDark: #141414;
+  --font-sans: "Netflix Sans", Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-netflixDark text-white font-sans;
+    margin: 0;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom scrollbar for horizontal scrolling (Netflix style) */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
